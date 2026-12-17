@@ -1,527 +1,289 @@
 [
     {
-        "ticker": "005930",
-        "name": "삼성전자",
+        "ticker": "018260",
+        "name": "삼성에스디에스",
         "step": 3,
-        "price": 174800,
-        "rsi": 40.01
-    },
-    {
-        "ticker": "402340",
-        "name": "SK스퀘어",
-        "step": 3,
-        "price": 706000,
-        "rsi": 44.65
-    },
-    {
-        "ticker": "006400",
-        "name": "삼성SDI",
-        "step": 3,
-        "price": 485500,
-        "rsi": 53.71
-    },
-    {
-        "ticker": "034020",
-        "name": "두산에너빌리티",
-        "step": 3,
-        "price": 48650,
-        "rsi": 48.57
-    },
-    {
-        "ticker": "086790",
-        "name": "하나금융지주",
-        "step": 2,
-        "price": 105800,
-        "rsi": 28.32
-    },
-    {
-        "ticker": "267260",
-        "name": "HD현대일렉트릭",
-        "step": 3,
-        "price": 533000,
-        "rsi": 56.99
-    },
-    {
-        "ticker": "051910",
-        "name": "LG화학",
-        "step": 3,
-        "price": 267000,
-        "rsi": 64.5
+        "price": 293500,
+        "rsi": 65.97
     },
     {
         "ticker": "033780",
         "name": "KT&G",
         "step": 2,
-        "price": 162200,
-        "rsi": 25.79
+        "price": 161100,
+        "rsi": 24.63
     },
     {
-        "ticker": "042700",
-        "name": "한미반도체",
+        "ticker": "032640",
+        "name": "LG유플러스",
         "step": 3,
-        "price": 171900,
-        "rsi": 50.41
+        "price": 14840,
+        "rsi": 45.98
     },
     {
-        "ticker": "024110",
-        "name": "기업은행",
-        "step": 2,
-        "price": 17510,
-        "rsi": 27.58
-    },
-    {
-        "ticker": "010950",
-        "name": "S-Oil",
-        "step": 2,
-        "price": 90100,
-        "rsi": 29.77
-    },
-    {
-        "ticker": "000990",
-        "name": "DB하이텍",
+        "ticker": "022100",
+        "name": "포스코DX",
         "step": 3,
-        "price": 79200,
-        "rsi": 49.39
+        "price": 24700,
+        "rsi": 58.28
     },
     {
-        "ticker": "088350",
-        "name": "한화생명",
+        "ticker": "302440",
+        "name": "SK바이오사이언스",
         "step": 3,
-        "price": 3705,
-        "rsi": 44.48
+        "price": 37450,
+        "rsi": 45.94
     },
     {
-        "ticker": "457190",
-        "name": "이수스페셜티케미컬",
+        "ticker": "026960",
+        "name": "동서",
         "step": 3,
-        "price": 90100,
-        "rsi": 59.91
-    },
-    {
-        "ticker": "007340",
-        "name": "DN오토모티브",
-        "step": 3,
-        "price": 45250,
-        "rsi": 63.01
-    },
-    {
-        "ticker": "011780",
-        "name": "금호석유화학",
-        "step": 3,
-        "price": 104500,
-        "rsi": 60.13
+        "price": 25550,
+        "rsi": 41.18
     },
     {
         "ticker": "031210",
         "name": "서울보증보험",
-        "step": 2,
-        "price": 34850,
-        "rsi": 29.7
+        "step": 3,
+        "price": 35250,
+        "rsi": 32.53
     },
     {
-        "ticker": "011170",
-        "name": "롯데케미칼",
+        "ticker": "089860",
+        "name": "롯데렌탈",
         "step": 3,
-        "price": 55800,
-        "rsi": 69.42
-    },
-    {
-        "ticker": "450080",
-        "name": "에코프로머티",
-        "step": 3,
-        "price": 31750,
-        "rsi": 57.0
-    },
-    {
-        "ticker": "014680",
-        "name": "한솔케미칼",
-        "step": 3,
-        "price": 191800,
-        "rsi": 49.71
+        "price": 58500,
+        "rsi": 65.44
     },
     {
         "ticker": "279570",
         "name": "케이뱅크",
         "step": 2,
-        "price": 4820,
-        "rsi": 29.57
+        "price": 4755,
+        "rsi": 27.38
     },
     {
-        "ticker": "204320",
-        "name": "HL만도",
+        "ticker": "007070",
+        "name": "GS리테일",
         "step": 3,
-        "price": 40500,
-        "rsi": 61.2
+        "price": 21300,
+        "rsi": 46.54
     },
     {
-        "ticker": "018670",
-        "name": "SK가스",
-        "step": 2,
-        "price": 197400,
-        "rsi": 28.39
-    },
-    {
-        "ticker": "023590",
-        "name": "다우기술",
+        "ticker": "395400",
+        "name": "SK리츠",
         "step": 3,
-        "price": 35600,
-        "rsi": 59.67
+        "price": 5150,
+        "rsi": 58.51
     },
     {
-        "ticker": "051915",
-        "name": "LG화학우",
+        "ticker": "006280",
+        "name": "녹십자",
         "step": 3,
-        "price": 117300,
-        "rsi": 61.73
+        "price": 122100,
+        "rsi": 41.06
     },
     {
-        "ticker": "285130",
-        "name": "SK케미칼",
+        "ticker": "030610",
+        "name": "교보증권",
         "step": 3,
-        "price": 46800,
-        "rsi": 61.76
+        "price": 7500,
+        "rsi": 42.46
     },
     {
-        "ticker": "000370",
-        "name": "한화손해보험",
+        "ticker": "214320",
+        "name": "이노션",
         "step": 3,
-        "price": 6550,
-        "rsi": 53.01
+        "price": 16790,
+        "rsi": 40.42
     },
     {
-        "ticker": "009240",
-        "name": "한샘",
-        "step": 2,
-        "price": 28350,
-        "rsi": 23.82
-    },
-    {
-        "ticker": "248070",
-        "name": "솔루엠",
+        "ticker": "071055",
+        "name": "한국금융지주우",
         "step": 3,
-        "price": 10320,
-        "rsi": 44.91
+        "price": 109800,
+        "rsi": 44.94
     },
     {
-        "ticker": "001270",
-        "name": "부국증권",
+        "ticker": "317450",
+        "name": "명인제약",
         "step": 3,
-        "price": 47650,
-        "rsi": 62.77
+        "price": 42400,
+        "rsi": 53.25
     },
     {
-        "ticker": "336370",
-        "name": "솔루스첨단소재",
+        "ticker": "058650",
+        "name": "세아홀딩스",
         "step": 3,
-        "price": 6740,
-        "rsi": 52.6
+        "price": 128400,
+        "rsi": 52.93
     },
     {
         "ticker": "069260",
         "name": "TKG휴켐스",
         "step": 2,
-        "price": 10400,
-        "rsi": 28.53
+        "price": 10450,
+        "rsi": 29.72
+    },
+    {
+        "ticker": "001940",
+        "name": "KISCO홀딩스",
+        "step": 3,
+        "price": 27200,
+        "rsi": 49.73
     },
     {
         "ticker": "009410",
         "name": "태영건설",
         "step": 2,
-        "price": 1205,
-        "rsi": 22.58
+        "price": 1204,
+        "rsi": 22.49
     },
     {
-        "ticker": "075580",
-        "name": "세진중공업",
+        "ticker": "010780",
+        "name": "아이에스동서",
         "step": 3,
-        "price": 6990,
-        "rsi": 51.52
+        "price": 13140,
+        "rsi": 44.58
     },
     {
-        "ticker": "015860",
-        "name": "일진홀딩스",
+        "ticker": "002810",
+        "name": "삼영무역",
         "step": 3,
-        "price": 7420,
-        "rsi": 58.27
+        "price": 21050,
+        "rsi": 56.49
     },
     {
-        "ticker": "306200",
-        "name": "세아제강",
+        "ticker": "403550",
+        "name": "쏘카",
         "step": 3,
-        "price": 114400,
-        "rsi": 52.51
+        "price": 9530,
+        "rsi": 45.32
     },
     {
-        "ticker": "005420",
-        "name": "코스모화학",
+        "ticker": "031430",
+        "name": "신세계인터내셔날",
         "step": 3,
-        "price": 8280,
-        "rsi": 47.41
+        "price": 9600,
+        "rsi": 43.71
     },
     {
-        "ticker": "004710",
-        "name": "한솔테크닉스",
+        "ticker": "005680",
+        "name": "삼영전자",
         "step": 3,
-        "price": 5840,
-        "rsi": 44.78
+        "price": 12870,
+        "rsi": 66.81
     },
     {
-        "ticker": "084010",
-        "name": "대한제강",
+        "ticker": "226320",
+        "name": "잇츠한불",
         "step": 3,
-        "price": 8800,
-        "rsi": 61.92
+        "price": 11810,
+        "rsi": 65.16
     },
     {
-        "ticker": "030210",
-        "name": "다올투자증권",
+        "ticker": "003120",
+        "name": "일성아이에스",
         "step": 3,
-        "price": 4050,
-        "rsi": 57.76
+        "price": 21650,
+        "rsi": 58.24
     },
     {
         "ticker": "381970",
         "name": "KG모빌리티플랫폼",
         "step": 2,
-        "price": 4710,
-        "rsi": 28.7
+        "price": 4655,
+        "rsi": 27.49
     },
     {
-        "ticker": "092790",
-        "name": "넥스틸",
+        "ticker": "016580",
+        "name": "환인제약",
         "step": 3,
-        "price": 8800,
-        "rsi": 51.05
+        "price": 10910,
+        "rsi": 57.82
     },
     {
-        "ticker": "900140",
-        "name": "엘브이엠씨홀딩스",
-        "step": 2,
-        "price": 922,
-        "rsi": 25.65
-    },
-    {
-        "ticker": "086520",
-        "name": "에코프로",
+        "ticker": "003070",
+        "name": "코오롱글로벌",
         "step": 3,
-        "price": 72300,
-        "rsi": 50.12
+        "price": 8130,
+        "rsi": 47.47
     },
     {
-        "ticker": "222800",
-        "name": "심텍",
+        "ticker": "039570",
+        "name": "HDC랩스",
         "step": 3,
-        "price": 105800,
-        "rsi": 47.79
+        "price": 7130,
+        "rsi": 50.22
     },
     {
-        "ticker": "080220",
-        "name": "제주반도체",
+        "ticker": "003555",
+        "name": "LG우",
         "step": 3,
-        "price": 52700,
-        "rsi": 46.86
+        "price": 61400,
+        "rsi": 48.97
     },
     {
-        "ticker": "067310",
-        "name": "하나마이크론",
+        "ticker": "328130",
+        "name": "루닛",
         "step": 3,
-        "price": 23500,
-        "rsi": 44.72
+        "price": 18900,
+        "rsi": 63.15
     },
     {
-        "ticker": "043260",
-        "name": "성호전자",
+        "ticker": "241710",
+        "name": "코스메카코리아",
         "step": 3,
-        "price": 18500,
-        "rsi": 38.91
+        "price": 121900,
+        "rsi": 57.5
     },
     {
-        "ticker": "083650",
-        "name": "비에이치아이",
+        "ticker": "115180",
+        "name": "큐리언트",
         "step": 3,
-        "price": 38550,
-        "rsi": 49.98
+        "price": 21150,
+        "rsi": 58.96
     },
     {
-        "ticker": "083450",
-        "name": "GST",
+        "ticker": "456010",
+        "name": "아이씨티케이",
         "step": 3,
-        "price": 46450,
-        "rsi": 53.03
+        "price": 35350,
+        "rsi": 62.67
     },
     {
-        "ticker": "126340",
-        "name": "비나텍",
+        "ticker": "027360",
+        "name": "아주IB투자",
         "step": 3,
-        "price": 105200,
-        "rsi": 53.38
+        "price": 4140,
+        "rsi": 70.42
     },
     {
-        "ticker": "425420",
-        "name": "티에프이",
+        "ticker": "236200",
+        "name": "슈프리마",
         "step": 3,
-        "price": 59400,
-        "rsi": 49.3
+        "price": 67500,
+        "rsi": 62.75
     },
     {
-        "ticker": "014620",
-        "name": "성광벤드",
+        "ticker": "298830",
+        "name": "슈어소프트테크",
         "step": 3,
-        "price": 22050,
-        "rsi": 53.97
+        "price": 4725,
+        "rsi": 72.64
     },
     {
-        "ticker": "340570",
-        "name": "티앤엘",
+        "ticker": "036190",
+        "name": "금화피에스시",
         "step": 3,
-        "price": 30200,
-        "rsi": 63.5
+        "price": 33350,
+        "rsi": 54.89
     },
     {
-        "ticker": "219130",
-        "name": "타이거일렉",
+        "ticker": "046440",
+        "name": "KG파이낸셜",
         "step": 3,
-        "price": 74600,
-        "rsi": 43.78
-    },
-    {
-        "ticker": "044490",
-        "name": "태웅",
-        "step": 3,
-        "price": 19640,
-        "rsi": 49.38
-    },
-    {
-        "ticker": "036710",
-        "name": "심텍홀딩스",
-        "step": 3,
-        "price": 7280,
-        "rsi": 61.35
-    },
-    {
-        "ticker": "077360",
-        "name": "덕산하이메탈",
-        "step": 3,
-        "price": 7930,
-        "rsi": 49.05
-    },
-    {
-        "ticker": "078350",
-        "name": "한양디지텍",
-        "step": 3,
-        "price": 22400,
-        "rsi": 48.09
-    },
-    {
-        "ticker": "080580",
-        "name": "오킨스전자",
-        "step": 3,
-        "price": 14410,
-        "rsi": 44.01
-    },
-    {
-        "ticker": "071200",
-        "name": "인피니트헬스케어",
-        "step": 3,
-        "price": 9860,
-        "rsi": 37.65
-    },
-    {
-        "ticker": "052710",
-        "name": "아모텍",
-        "step": 3,
-        "price": 12830,
-        "rsi": 48.4
-    },
-    {
-        "ticker": "461300",
-        "name": "아이스크림미디어",
-        "step": 3,
-        "price": 17740,
-        "rsi": 59.14
-    },
-    {
-        "ticker": "086390",
-        "name": "유니테스트",
-        "step": 3,
-        "price": 10290,
-        "rsi": 49.51
-    },
-    {
-        "ticker": "482630",
-        "name": "삼양엔씨켐",
-        "step": 3,
-        "price": 8910,
-        "rsi": 45.6
-    },
-    {
-        "ticker": "064820",
-        "name": "케이프",
-        "step": 3,
-        "price": 6000,
-        "rsi": 52.2
-    },
-    {
-        "ticker": "254490",
-        "name": "미래반도체",
-        "step": 3,
-        "price": 12700,
-        "rsi": 49.19
-    },
-    {
-        "ticker": "272110",
-        "name": "케이엔제이",
-        "step": 3,
-        "price": 22200,
-        "rsi": 48.35
-    },
-    {
-        "ticker": "078150",
-        "name": "HB테크놀러지",
-        "step": 3,
-        "price": 1851,
-        "rsi": 51.64
-    },
-    {
-        "ticker": "405100",
-        "name": "큐알티",
-        "step": 3,
-        "price": 13860,
-        "rsi": 48.24
-    },
-    {
-        "ticker": "038390",
-        "name": "레드캡투어",
-        "step": 3,
-        "price": 9910,
-        "rsi": 51.68
-    },
-    {
-        "ticker": "098070",
-        "name": "한텍",
-        "step": 3,
-        "price": 15020,
-        "rsi": 47.32
-    },
-    {
-        "ticker": "066620",
-        "name": "국보디자인",
-        "step": 3,
-        "price": 22650,
-        "rsi": 60.15
-    },
-    {
-        "ticker": "014940",
-        "name": "오리엔탈정공",
-        "step": 3,
-        "price": 3570,
-        "rsi": 54.45
-    },
-    {
-        "ticker": "310200",
-        "name": "애니플러스",
-        "step": 3,
-        "price": 3005,
-        "rsi": 73.23
+        "price": 4400,
+        "rsi": 79.56
     }
 ]
